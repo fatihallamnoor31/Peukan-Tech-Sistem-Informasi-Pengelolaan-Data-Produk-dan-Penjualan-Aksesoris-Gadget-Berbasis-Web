@@ -1,0 +1,4 @@
+# The PHP + MySQL app in sistem_penjualan/ cannot run on Netlify (no PHP runtime).
+# Netlify only serves the static landing page in public/. See HOSTING.md.
+[build]
+  publish = "public"
